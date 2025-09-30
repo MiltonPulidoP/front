@@ -1,0 +1,18 @@
+[
+    {
+        "id": 1,
+        "usuario": "admin",
+        "password": "admin123",
+        "nombre": "Administrador Principal",
+        "email": "admin@techsolutionspro.com",
+        "rol": "administrador"
+    },
+    {
+        "id": 2,
+        "usuario": "manager",
+        "password": "manager123",
+        "nombre": "Gerente de Ventas",
+        "email": "manager@techsolutionspro.com",
+        "rol": "gerente"
+    }
+]

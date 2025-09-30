@@ -1,0 +1,27 @@
+body {
+    background-color: #f5f5f5;
+}
+
+.navbar-brand .badge {
+    font-size: 0.7rem;
+}
+
+.table img {
+    max-width: 50px;
+    border-radius: 4px;
+}
+
+.modal-backdrop {
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.modal-content {
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.btn-action {
+    padding: 0.25rem 0.5rem;
+    font-size: 0.875rem;
+}
