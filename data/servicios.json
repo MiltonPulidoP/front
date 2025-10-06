@@ -1,56 +1,110 @@
 [
-    {
-        "id": 1,
-        "nombre": "Desarrollo Web Personalizado",
-        "descripcion": "Creación de sitios web a medida con las últimas tecnologías y frameworks modernos. Incluye diseño responsivo, optimización SEO y integración con sistemas existentes.",
-        "precio": 1500.00,
-        "cantidad": 10,
-        "imagen": "https://images.unsplash.com/photo-1627398242454-45a1465c2479?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600&q=80",
-        "enPromocion": true
-    },
-    {
-        "id": 2,
-        "nombre": "Aplicaciones Móviles",
-        "descripcion": "Desarrollo de aplicaciones nativas e híbridas para iOS y Android. Incluye diseño UX/UI, testing y publicación en tiendas oficiales.",
-        "precio": 2500.00,
-        "cantidad": 5,
-        "imagen": "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600&q=80",
-        "enPromocion": false
-    },
-    {
-        "id": 3,
-        "nombre": "Consultoría Tecnológica",
-        "descripcion": "Asesoramiento especializado para transformación digital, migración a la nube y optimización de procesos empresariales.",
-        "precio": 200.00,
-        "cantidad": 20,
-        "imagen": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600&q=80",
-        "enPromocion": true
-    },
-    {
-        "id": 4,
-        "nombre": "E-commerce Solutions",
-        "descripcion": "Implementación de tiendas online completas con carrito de compras, pasarelas de pago y gestión de inventario.",
-        "precio": 1800.00,
-        "cantidad": 8,
-        "imagen": "https://images.unsplash.com/photo-1563013544-824ae1b704d3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600&q=80",
-        "enPromocion": false
-    },
-    {
-        "id": 5,
-        "nombre": "Soporte Técnico 24/7",
-        "descripcion": "Servicio de soporte técnico continuo para resolver incidencias y mantener tus sistemas operativos.",
-        "precio": 300.00,
-        "cantidad": 15,
-        "imagen": "https://images.unsplash.com/photo-1581094794329-c8112a89af12?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600&q=80",
-        "enPromocion": true
-    },
-    {
-        "id": 6,
-        "nombre": "Marketing Digital",
-        "descripcion": "Estrategias de marketing digital incluyendo SEO, SEM, redes sociales y email marketing para aumentar tu presencia online.",
-        "precio": 1200.00,
-        "cantidad": 12,
-        "imagen": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600&q=80",
-        "enPromocion": false
-    }
+  {
+    "id": 1,
+    "nombre": "Desarrollo Web Personalizado",
+    "descripcion": "Creación de sitios web a medida con las últimas tecnologías y frameworks modernos. Incluye diseño responsivo, optimización SEO y integración con sistemas existentes.",
+    "precio": 1500.00,
+    "cantidad": 10,
+    "imagen": "https://images.unsplash.com/photo-1627398242454-45a1465c2479?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600&q=80",
+    "enPromocion": true
+  },
+  {
+    "id": 2,
+    "nombre": "Aplicaciones Móviles",
+    "descripcion": "Desarrollo de aplicaciones nativas e híbridas para iOS y Android. Incluye diseño UX/UI, testing y publicación en tiendas oficiales.",
+    "precio": 2500.00,
+    "cantidad": 5,
+    "imagen": "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600&q=80",
+    "enPromocion": false
+  },
+  {
+    "id": 3,
+    "nombre": "Consultoría Tecnológica",
+    "descripcion": "Asesoramiento especializado para transformación digital, migración a la nube y optimización de procesos empresariales.",
+    "precio": 200.00,
+    "cantidad": 20,
+    "imagen": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600&q=80",
+    "enPromocion": true
+  },
+  {
+    "id": 4,
+    "nombre": "E-commerce Solutions",
+    "descripcion": "Implementación de tiendas online completas con carrito de compras, pasarelas de pago y gestión de inventario.",
+    "precio": 1800.00,
+    "cantidad": 8,
+    "imagen": "https://images.unsplash.com/photo-1563013544-824ae1b704d3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600&q=80",
+    "enPromocion": false
+  },
+  {
+    "id": 5,
+    "nombre": "Soporte Técnico 24/7",
+    "descripcion": "Servicio de soporte técnico continuo para resolver incidencias y mantener tus sistemas operativos.",
+    "precio": 300.00,
+    "cantidad": 15,
+    "imagen": "https://images.unsplash.com/photo-1581094794329-c8112a89af12?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600&q=80",
+    "enPromocion": true
+  },
+  {
+    "id": 6,
+    "nombre": "Marketing Digital",
+    "descripcion": "Estrategias de marketing digital incluyendo SEO, SEM, redes sociales y email marketing para aumentar tu presencia online.",
+    "precio": 1200.00,
+    "cantidad": 12,
+    "imagen": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600&q=80",
+    "enPromocion": false
+  },
+  {
+    "id": 7,
+    "nombre": "Diseño UX/UI Profesional",
+    "descripcion": "Diseño de interfaces de usuario y experiencias de usuario optimizadas para máxima conversión y usabilidad.",
+    "precio": 900.00,
+    "cantidad": 7,
+    "imagen": "https://images.unsplash.com/photo-1561070791-2526d30994b5?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600&q=80",
+    "enPromocion": true
+  },
+  {
+    "id": 8,
+    "nombre": "Cloud Computing",
+    "descripcion": "Soluciones de infraestructura en la nube con AWS, Google Cloud y Azure para escalabilidad y rendimiento.",
+    "precio": 2200.00,
+    "cantidad": 6,
+    "imagen": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600&q=80",
+    "enPromocion": false
+  },
+  {
+    "id": 9,
+    "nombre": "Ciberseguridad Integral",
+    "descripcion": "Protección de sistemas y datos con auditorías de seguridad, pentesting y planes de contingencia.",
+    "precio": 2800.00,
+    "cantidad": 4,
+    "imagen": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600&q=80",
+    "enPromocion": true
+  },
+  {
+    "id": 10,
+    "nombre": "Automatización de Procesos",
+    "descripcion": "Automatización de flujos de trabajo empresariales con RPA y herramientas de productividad.",
+    "precio": 1700.00,
+    "cantidad": 9,
+    "imagen": "https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600&q=80",
+    "enPromocion": false
+  },
+  {
+    "id": 11,
+    "nombre": "Inteligencia Artificial Empresarial",
+    "descripcion": "Implementación de soluciones de IA y machine learning para análisis predictivo y automatización inteligente.",
+    "precio": 3500.00,
+    "cantidad": 3,
+    "imagen": "https://images.unsplash.com/photo-1677442136019-21780ecad995?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600&q=80",
+    "enPromocion": true
+  },
+  {
+    "id": 12,
+    "nombre": "Blockchain y Web3",
+    "descripcion": "Desarrollo de aplicaciones descentralizadas, smart contracts y soluciones blockchain para empresas.",
+    "precio": 4200.00,
+    "cantidad": 2,
+    "imagen": "https://images.unsplash.com/photo-1639762681485-074b7f938ba0?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600&q=80",
+    "enPromocion": false
+  }
 ]
